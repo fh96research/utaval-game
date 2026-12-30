@@ -1,0 +1,2 @@
+{ "name": "Utaval", "short_name": "Utaval", "start_url": "./", "scope": "./", "display": "fullscreen", "background_color": "#14191f", "theme_color": "#14191f",
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }, { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }] }
